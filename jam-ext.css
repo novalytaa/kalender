@@ -1,0 +1,44 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #ffd6e0, #d6f0ff);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  text-align: center;
+}
+
+.card {
+  background: #ffffffcc;
+  backdrop-filter: blur(10px);
+  padding: 30px 50px;
+  border-radius: 25px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.tanggal {
+  font-size: 20px;
+  color: #7a7a7a;
+  margin-bottom: 10px;
+}
+
+.jam {
+  font-size: 60px;
+  font-weight: bold;
+  color: #ff8fab;
+}
+
+.kedip {
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  0% {opacity: 1;}
+  50% {opacity: 0;}
+  100% {opacity: 1;}
+}
